@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #222;
+}
+
+header {
+    background-color: #12345a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    padding: 25px;
+}
+
+button {
+    background-color: #12345a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
